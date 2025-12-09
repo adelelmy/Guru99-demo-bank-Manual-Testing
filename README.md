@@ -61,5 +61,5 @@ This project strengthened understanding of the Software Testing Life Cycle (STLC
 ## 👩‍💻 Author
 *Adel Elmy*  
 Software Testing Engineer  
-📧 [adelelmy6@gmail.com]  
+📧 [adelelmy7@gmail.com]  
 💼 [LinkedIn Profile](www.linkedin.com/in/adel-elmy)
